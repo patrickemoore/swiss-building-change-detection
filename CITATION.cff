@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Building Change Detection in Swiss Aerial Imagery"
+type: software
+authors:
+  - family-names: Moore
+    given-names: Patrick
+license: MIT
+repository-code: "https://github.com/patrickemoore/swiss-building-change-detection"
+date-released: 2026-12-14

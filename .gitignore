@@ -1,0 +1,27 @@
+# downloaded data, caches and model outputs, tens of GB
+data/*
+!data/README.md
+outputs/
+
+# environments and tool caches
+.venv/
+__pycache__/
+*.egg-info/
+.mypy_cache/
+.pytest_cache/
+.coverage
+.ruff_cache/
+.ipynb_checkpoints/
+.vscode/
+
+# LaTeX build files
+*.aux
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.synctex.gz
+
+# report sources stay local and only the PDF is published
+report/

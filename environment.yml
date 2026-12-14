@@ -1,0 +1,10 @@
+# this installs a CUDA 12.6 build of PyTorch, so without an NVIDIA GPU switch the index URL below to the CPU one
+name: changedet
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      - -e .[notebook]
